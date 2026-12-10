@@ -966,10 +966,10 @@ require('lazy').setup({
 
   -- Enable markdown preview
   {
-    'selimacerbas/markdown-preview.nvim',
-    dependencies = { 'selimacerbas/live-server.nvim' },
+    'selimacerbas/mdkite.nvim',
+    dependencies = { 'selimacerbas/kitehost.nvim' },
     config = function()
-      require('markdown_preview').setup {
+      require('mdkite').setup {
         -- all optional; sane defaults shown
         host = '0.0.0.0',
         port = 8421,
