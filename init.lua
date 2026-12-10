@@ -1,5 +1,11 @@
 --[[
 
+
+NOTES:
+Tree-sitter should now be installed via first installing nodejs
+and then doing `npm install -g tree-sitter-cli`. This is what is now used
+to enable `TSInstall <language>`
+
 =====================================================================
 ==================== READ THIS BEFORE CONTINUING ====================
 =====================================================================
